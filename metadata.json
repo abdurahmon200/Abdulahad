@@ -1,0 +1,7 @@
+{
+  "name": "ManhwaHub - Modern Manhwa Platform",
+  "description": "A high-performance Manhwa reading platform featuring vertical scrolling, multi-language support (Uzbek/English), VIP subscription system, and a powerful admin panel for content management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
